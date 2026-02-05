@@ -5,7 +5,7 @@ This repository contains the simulation models, architectural designs, and mathe
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 As shown in the project workspace, the following files implement the core logic for the assignments:
 
@@ -35,4 +35,5 @@ As shown in the project workspace, the following files implement the core logic 
 ```bash
 javac DistributedSystemModel.java Deadlock_Resolution.java
 java DistributedSystemModel
+
 java Deadlock_Resolution
