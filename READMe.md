@@ -1,7 +1,7 @@
 # ICS 2403: Distributed Systems - Telecom Network Engineering
-**Final Year Assignment | TIE JKUAT**
+** Assignment 3 | TIE JKUAT**
 
-This repository contains the simulation models, architectural designs, and mathematical justifications for the ICS 2403 Distributed Systems assignments.
+This repository contains the simulation models, architectural designs, and mathematical justifications for the ICS 2403 Distributed Systems assignment 3.
 
 ---
 
@@ -37,3 +37,4 @@ javac DistributedSystemModel.java Deadlock_Resolution.java
 java DistributedSystemModel
 
 java Deadlock_Resolution
+
